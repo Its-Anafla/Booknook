@@ -7,10 +7,10 @@ Biblioteca pessoal, lista de desejos e registro de leitura.
 ## Membros da equipe
 | Nome | Matrícula |
 |------|-----------|
-| Ana Flávia Peixoto | _preencher_ |
-| Giovane Cabral Pires Gonçalves | _preencher_ |
-| Rafael Csizmar | _preencher_ |
-| Raphael Donizette | _preencher_ |
+| Ana Flávia dos Santos Peixoto | 2026.2.08.001 |
+| Giovane Cabral Pires Gonçalves | 2026.1.08.037 |
+| Rafael Silva Barroso Csizmar de Oliveira | 2025.1.08.043 |
+| Raphael Donizette da Silva Alves | 2026.1.08.046 |
 
 ## Vídeo da Entrega 2
 _link do vídeo (YouTube não listado / Google Drive com acesso por link)_
