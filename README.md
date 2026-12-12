@@ -13,7 +13,7 @@ Biblioteca pessoal, lista de desejos e registro de leitura.
 | Raphael Donizette da Silva Alves | 2026.1.08.046 |
 
 ## Vídeo da Entrega 2
-_link do vídeo (YouTube não listado / Google Drive com acesso por link)_
+https://youtu.be/bgo6Ag1EeYQ
 
 ## Como executar
 Pré-requisito: **Java 21 ou mais novo** (desenvolvido e testado com Java 21). Não é preciso instalar Maven nem banco de dados.
